@@ -11,13 +11,13 @@ Welcome to the mini-meetup-2016-02-28 wiki!
   :description "FIXME: write this!"
   :url "http://example.com/FIXME"
 
-  :dependencies [[org.clojure/clojure "1.6.0"]
-                 [org.clojure/clojurescript "0.0-2755"]]
+  :dependencies [[org.clojure/clojure "1.8.0"]
+                 [org.clojure/clojurescript "1.7.228"]]
 
-  :node-dependencies [[source-map-support "0.2.8"]]
+  :node-dependencies [[source-map-support "0.4.0"]]
 
-  :plugins [[lein-cljsbuild "1.0.4"]
-            [lein-npm "0.4.0"]]
+  :plugins [[lein-cljsbuild "1.1.2"]
+            [lein-npm "0.6.2"]]
 
   :source-paths ["src"]
 
