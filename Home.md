@@ -6,7 +6,7 @@ Welcome to the mini-meetup-2016-02-28 wiki!
 * sudo apt-get install rlwrap
 * follow instructions for [lein-mies-node](https://github.com/swannodette/mies-node-template)
 * update dependencies:
-```
+```clojure
 (defproject hello-mies-world "0.1.0-SNAPSHOT"
   :description "FIXME: write this!"
   :url "http://example.com/FIXME"
